@@ -1,0 +1,46 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF0F5">
+
+    <TextView
+        android:text="Strawberry Converter 🍓"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#FF3B6A"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/inputKg"
+        android:hint="Masukkan berat (kg)"
+        android:inputType="numberDecimal"
+        android:backgroundTint="#FF8FA3"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnConvert"
+        android:text="Convert 🍓💗"
+        android:backgroundTint="#FF3B6A"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/resultText"
+        android:text="Hasil konversi muncul di sini"
+        android:textSize="18sp"
+        android:textColor="#C2185B"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>
